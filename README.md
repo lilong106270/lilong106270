@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Long Li
 
-<!--
-**lilong106270/lilong106270** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, practical software — mostly tools that run entirely in your browser (no uploads, no accounts, no subscriptions) and Google Sheets automation.
 
-Here are some ideas to get you started:
+**Free tools on GitHub**
+- [Sheets Automation Toolkit (free)](https://github.com/lilong106270/sheets-automation-toolkit-free) — 3 of my 14 Apps Scripts: remove duplicates, highlight duplicates, clean messy data
+- [CSV Cleaner Lite](https://github.com/lilong106270/csv-cleaner-lite) — clean CSV files offline, right in the browser
+- [QR Code Generator Lite](https://github.com/lilong106270/qr-code-generator-lite) — single QR codes, generated locally
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Full versions & shop:** https://ko-fi.com/lilong
+
+**Payments consulting** — I help people outside the US/UK open Stripe + Wise and accept Alipay / WeChat Pay. Details on my Ko-fi page.
+
+**Also building:** [Alex OS](https://github.com/lilong106270/alex-os) and [Alex Phone OS](https://github.com/lilong106270/alex-phone-os), two from-scratch operating systems.
